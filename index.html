@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>Pomodoro Timer</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>Pomodoro Timer</h1>
+
+<input type="number" id="workTime" placeholder="Tempo trabalho (min)">
+<input type="number" id="breakTime" placeholder="Tempo pausa (min)">
+
+<h2 id="timer">00:00</h2>
+
+<button onclick="startTimer()">Start</button>
+<button onclick="pauseTimer()">Pause</button>
+
+<h3>Histórico</h3>
+<ul id="history"></ul>
+
+<script src="app.js"></script>
+
+</body>
+</html>
